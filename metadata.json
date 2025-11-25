@@ -1,0 +1,7 @@
+{
+  "name": "Restaurant Kibela Voice Agent",
+  "description": "An AI voice agent for taking restaurant reservations in Bulgarian, powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
